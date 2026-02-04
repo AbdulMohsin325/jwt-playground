@@ -1,0 +1,16 @@
+1. Packages
+#from fastapi import FastAPI
+fastapi = whole package and FastAPI = class 
+
+(fastapi contains
+FastAPI , HTTPException , Request , Depends , status , etc
+)
+(FastAPI is a class used to 
+ create backend application, Register  routes , Handle requests & responses
+)
+(FastAPI is server and port dependent and that is done by uvicorn)
+
+
+2.working of Packages
+
+3.

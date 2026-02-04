@@ -1,6 +1,7 @@
 # Note: 
 # Private key stays only on backend 
 # public key can be shared with frontend
+# this is RSA asymmetric encryption example
 
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
